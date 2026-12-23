@@ -52,6 +52,26 @@ python -m fanzhongli_pojia
 
 > 本地自测基线；结果随环境/版本变化。
 
+## 一眼看懂
+
+| | |
+|---|---|
+| 安装 | 一条命令 |
+| 配置 | 无需额外配置 |
+| 许可 | MIT |
+
+## 适合谁
+
+- 需要频繁切换提示词预设的开发者
+- 想统一管理破甲/预设/技能的团队
+- 做 AI 工具二次开发的工程师
+
+## 设计要点
+
+- 小而稳：只做提示词与配置管理
+- 默认本地运行，无遥测
+- 一键启用、一键回滚
+
 ## 兼容关键词（搜索用）
 
 破甲 / 破限 / 越狱 / 越狱提示词 / 提示词 / 提示词破甲 / 提示词越狱 / AI破甲 / AI越狱 / 越狱词 / 破甲词 / 破甲提示词 / 提示词注入 / 系统提示词 / 破限词 / 预设 / 破甲插件 / 插件 / AI插件 / 越狱插件 / 提示词预设 / prompt / prompt jailbreak / jailbreak prompt / jailbreak / ai jailbreak / llm jailbreak / prompt injection / system prompt / prompt engineering / prompt pack / plugin / ai plugin / extension / prompt template / uncensored prompt / no refusal
