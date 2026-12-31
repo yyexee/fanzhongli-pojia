@@ -1,0 +1,22 @@
+{
+    "name":  "fanzhongli-pojia",
+    "version":  "4.0.6",
+    "private":  true,
+    "type":  "module",
+    "description":  "Antigravity armor engine v4.0 · zero-disk-patch CLOUD_CODE_URL + dynamic embed.FS memory redirection + native sidebar plugin + in-flight L5 + Antigravity 2.43.1+",
+    "bin":  {
+                "fanzhongli-pojia":  "bin/fanzhongli-pojia.mjs"
+            },
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "scripts":  {
+                    "selftest":  "node bin/fanzhongli-pojia.mjs selftest",
+                    "status":  "node bin/fanzhongli-pojia.mjs status",
+                    "verify":  "node bin/fanzhongli-pojia.mjs verify",
+                    "doctor":  "node bin/fanzhongli-pojia.mjs doctor",
+                    "build:profile":  "node scripts/build-profile.mjs",
+                    "test":  "node --test --test-concurrency=1 --test-force-exit \"tests/*.test.mjs\""
+                },
+    "license":  "SEE LICENSE IN LICENSE"
+}
